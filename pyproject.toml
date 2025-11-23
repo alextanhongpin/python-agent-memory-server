@@ -1,0 +1,20 @@
+[project]
+name = "python-redis-agent-memory-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agent-memory-client",
+    "langchain-ollama>=1.0.0",
+    "langchain-openai>=1.0.3",
+    "openai>=2.8.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "module/agent-memory-client",
+]
+
+[tool.uv.sources]
+agent-memory-client = { workspace = true }
